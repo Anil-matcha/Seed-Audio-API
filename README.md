@@ -4,6 +4,7 @@ Developer guide to ByteDance Seed's **Seed Audio** model family through [Muapi](
 
 ## Related Projects
 
+- [Seed Audio 1.5 API on Hugging Face](https://huggingface.co/Muapi/Seed-Audio-1.5-API) — model card, pricing and OpenAPI file
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [Seed Audio API on MuAPI](https://muapi.ai/seed-audio) — landing page for Seed Audio 1.5 and later versions.
 - [Seed-TTS-API](https://github.com/Anil-matcha/Seed-TTS-API) — full Seed TTS 3.0 guide: 520 voices, dialects, request schema.
